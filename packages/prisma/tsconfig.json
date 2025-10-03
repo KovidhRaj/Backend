@@ -1,0 +1,12 @@
+{
+  "extends":"@repo/typescript-config/base.json",
+  
+  "compilerOptions":{
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0"
+  }
+}
